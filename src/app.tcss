@@ -1,0 +1,53 @@
+Stopwatch {
+    background: $boost;
+    height: 100%;
+    content-align: center middle;
+    align: center middle;
+    width: 100%;
+    padding: 4;
+}
+
+TimeDisplay {
+    text-align: center;
+    text-style: bold;
+    color: $foreground-muted;
+    height: 3;
+}
+
+Button {
+    width: 16;
+}
+
+#stop {
+    display: none;
+}
+
+.started {
+    background: $success-muted;
+    color: $text;
+}
+
+.started TimeDisplay {
+    color: $foreground;
+    text-style: bold;
+}
+
+.started #start {
+    display: none;
+}
+
+.started #stop {
+    display: block;
+}
+
+.started #reset {
+    visibility: hidden;
+}
+
+.started Header {
+    color: $success-muted;
+}
+
+.started Footer {
+    color: $success-muted;
+}

@@ -1,0 +1,15 @@
+[project]
+name = "stopwatch"
+version = "0.1.0"
+description = "Stopwatch TUI from Textual Stopwatch tutorial"
+dependencies = [
+    "textual==6.3.0",
+    ]
+requires-python = ">=3.4"
+
+[project.scripts]
+stopwatch = "stopwatch.main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
